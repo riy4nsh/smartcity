@@ -1,0 +1,576 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family:Poppins;
+}
+
+/* navbar start */
+
+/* Assuming you're trying to target a specific class, such as `.navbar` */
+.navbar {
+  max-width: 100%;
+  height: 0px;
+  background-color:transparent;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  align-items: center;
+  top: 0; /* Stick to the top of the page */
+  z-index: 1000; /* Ensure it's above other content */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow for visual effect */
+  /* filter: opacity(0.8);  */
+}
+.logo img{
+  height: 70px;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
+
+  
+}
+
+a {
+color: black;
+font-size: 18px;
+text-decoration: none;
+}
+
+
+
+/* Navbar General Styling */
+.navbar {
+  text-decoration: none;
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo Styling */
+.logo {
+  font-family: cursive;
+  font-size: 30px;
+  font-weight: bolder;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 60px;
+  font-size: 20px;
+  padding-bottom: 40px;
+}
+
+/* Icons Styling */
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+  padding-bottom: 40px;
+}
+
+/* Icons Flexbox Child */
+.nav-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+      flex-direction: column;
+      height: auto;
+      padding: 10px;
+      text-align: center;
+  }
+  
+  .nav-links {
+      gap: 50px;
+      font-size: 18px;
+      margin-top: 10px;
+  }
+  
+  .nav-icons {
+      gap: 10px;
+      margin-top: 10px;
+  }
+  
+  .logo {
+      font-size: 26px;
+  }
+}
+
+
+
+/* navbar end */
+
+/* login bottom */
+
+
+
+/* CSS */
+.button-85 {
+    padding: 0.3em 1.2em;
+    border: none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    background: #111;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 5px;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    font-size: 16px;
+    color: black;
+    font-weight: bolder;
+  }
+  
+  .button-85:before {
+    content: "";
+    background: linear-gradient(
+      45deg,
+      #ff0000,
+      #ff7300,
+      #fffb00,
+      #48ff00,
+      #00ffd5,
+      #002bff,
+      #7a00ff,
+      #ff00c8,
+      #ff0000
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    -webkit-filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing-button-85 20s linear infinite;
+    transition: opacity 0.3s ease-in-out;
+    border-radius: 10px;
+  }
+  
+  @keyframes glowing-button-85 {
+    0% {
+      background-position: 0 0;
+    }
+    50% {
+      background-position: 400% 0;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+  
+  .button-85:after {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    left: 0;
+    top: 0;
+    border-radius: 5px;
+  }
+  
+
+  .home{
+    height: 60px;
+    width: 100%;
+    background-color: #f2f2f2;
+}
+.home h3{
+padding-left: 13%;
+padding-top: 20px;
+color: red;
+}
+.home a{
+    text-decoration: none;
+    color: black;
+}
+.home a:hover{
+    color: red;
+}
+
+.bg-img {
+    /* The image used */
+    background-image: url('https://cdn.pixabay.com/photo/2022/08/29/00/31/sunrise-7417746_960_720.jpg');
+
+  
+    /* Control the height of the image */
+    min-height:80%;
+    height: 800px;
+    width: 100%;
+    
+    /* Center and scale the image nicely */
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    position: relative;
+  }
+  
+  /* Add styles to the form container */
+  .container {
+    position: absolute;
+    right: 0;
+    margin: 20px;
+    max-width: 400px;
+    height: 400px;
+    padding: 16px;
+    background-color:transparent;
+    margin-right: 150px;
+    margin-top: 35px;
+  }
+  @media (max-width: 768px){
+  
+  }
+  
+  /* Full-width input fields */
+    input[type=text], input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    border: none;
+    background: #f1f1f1;
+  }
+  
+  input[type=text]:focus, input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+  }
+  
+  /* Set a style for the submit button */
+  .btn {
+    background-color: #163c89;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    width: 30%;
+    opacity: 0.9;
+    margin-left: 120px;
+    color: black;
+  }
+  .create {
+    background-color: #163c89;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+    margin-top: 10px;
+    color: black;
+  }
+  
+  .btn:hover {
+      transform: scale(1.03); 
+    transition: all 0.2s ease-out;
+    background-color: #0f704d;
+  }
+  .button-85:hover {
+    transform: scale(1.03); 
+  transition: all 0.2s ease-out;
+  background-color: #0f704d;
+}
+  
+
+/* Full-width input fields */
+input[type=text], input[type=password] {
+    width: 100%;
+    padding: 15px;
+    margin: 5px 0 22px 0;
+    display: inline-block;
+    border: none;
+    background: #f1f1f1;
+  }
+  
+  /* Add a background color when the inputs get focus */
+  input[type=text]:focus, input[type=password]:focus {
+    background-color: #ddd;
+    outline: none;
+  }
+  
+  /* Set a style for all buttons */
+  button {
+    background-color: #04AA6D;
+    color: white;
+    padding: 14px 20px;
+    margin: 8px 0;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    opacity: 0.9;
+  }
+  
+  button:hover {
+    opacity:1;
+  }
+  
+  /* Extra styles for the cancel button */
+  .cancelbtn {
+    padding: 14px 20px;
+    background-color: #f44336;
+  }
+  
+  /* Float cancel and signup buttons and add an equal width */
+  .cancelbtn, .signupbtn {
+    float: left;
+    width: 40%;
+    margin: 10px;
+  }
+  
+  /* Add padding to container elements */
+  .container {
+    padding: 16px;
+  }
+  
+  /* The Modal (background) */
+  .modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 50%; /* Full width */
+    height: 800px; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-color: #474e5d;
+    padding-top: 10px;
+    
+  }
+  
+  /* Modal Content/Box */
+  .modal-content {
+    background-color: #fefefe;
+    margin: 5% auto 15% auto; /* 5% from the top, 15% from the bottom and centered */
+    border: 1px solid #888;
+    width: 80%; /* Could be more or less, depending on screen size */
+  }
+  
+  /* Style the horizontal ruler */
+  hr {
+    border: 1px solid #f1f1f1;
+    margin-bottom: 25px;
+  }
+   
+  /* The Close Button (x) */
+  .close {
+    position: absolute;
+    height: 100vh;
+    right: 35px;
+    top: 15px;
+    font-size: 40px;
+    font-weight: bold;
+    color: #f1f1f1;
+  }
+  
+  .close:hover,
+  .close:focus {
+    color: #f44336;
+    cursor: pointer;
+  }
+  
+  /* Clear floats */
+  .clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+  
+  /* Change styles for cancel button and signup button on extra small screens */
+  @media screen and (max-width: 300px) {
+    .cancelbtn, .signupbtn {
+       width: 100%;
+    }
+  }
+
+  /* footer */
+  
+
+/* Global Settings */
+body {
+    background: #fbfbfd;
+}
+
+
+/* Footer Section Start */
+.new_footer_area {
+    background: #fbfbfd;
+}
+
+/* Footer Top Section */
+.new_footer_top {
+    padding: 100px 0 270px;
+    position: relative;
+    overflow-x: hidden;
+}
+
+.new_footer_top .container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content:center;
+}
+
+.new_footer_top .row {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.new_footer_top .col-lg-3, 
+.new_footer_top .col-md-6 {
+    min-width: 200px;
+    padding-right: 50px;
+    padding-left: 50px;
+}
+
+.new_footer_top .f-title {
+    color: #263b5e;
+    font-size: 22px;
+    padding-bottom: 15px;
+   
+
+}
+.list-unstyled a{
+    text-decoration: none;
+    color: black;
+}
+
+
+.new_footer_top .f_widget.about-widget .f_list li {
+    margin-bottom: 15px;
+    list-style: none;
+}
+
+.new_footer_top .f_widget.about-widget .f_list li:last-child {
+    margin-bottom: 0;
+}
+
+.new_footer_top .f_social_icon {
+    display: flex;
+    justify-content: flex-start;
+}
+
+.new_footer_top .f_social_icon a {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    font-size: 14px;
+    line-height: 45px;
+    color: #858da8;
+    display: inline-block;
+    background: #ebeef5;
+    text-align: center;
+    margin-right: 10px;
+    transition: all 0.2s linear;
+}
+
+.new_footer_top .f_social_icon a:hover {
+    background: #5e2ced;
+    border-color: #5e2ced;
+    color: white;
+}
+
+/* Footer Bottom Section */
+.footer_bottom {
+    font-size: 14px;
+    font-weight: 300;
+    color: #7f88a6;
+}
+
+.footer_bottom .row {
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    text-align: center;
+}
+
+
+.footer_bottom .col-lg-6.text-right,
+.footer_bottom .col-sm-5.text-right {
+    text-align: right;
+}
+
+/* Button Styles */
+.btn_get:hover {
+    color: #fff;
+    background: #6754e2;
+    border-color: #6754e2;
+    box-shadow: none;
+}
+
+.btn_get_two {
+    box-shadow: none;
+    background: #5e2ced;
+    border-color: #5e2ced;
+    color: #fff;
+    width: auto;
+    height: 30px;
+    border-radius: 10%;
+}
+
+.btn_get_two:hover {
+    background: transparent;
+    color: #5e2ced;
+}
+
+/* Footer Background */
+.new_footer_top .footer_bg {
+    position: absolute;
+    bottom: 0;
+    background: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEigB8iI5tb8WSVBuVUGc9UjjB8O0708X7Fdic_4O1LT4CmLHoiwhanLXiRhe82yw0R7LgACQ2IhZaTY0hhmGi0gYp_Ynb49CVzfmXtYHUVKgXXpWvJ_oYT8cB4vzsnJLe3iCwuzj-w6PeYq_JaHmy_CoGoa6nw0FBo-2xLdOPvsLTh_fmYH2xhkaZ-OGQ/s16000/footer_bg.png") no-repeat center;
+    width: 100%;
+    height: 266px;
+}
+
+.new_footer_top .footer_bg .footer_bg_one {
+    background: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEia0PYPxwT5ifToyP3SNZeQWfJEWrUENYA5IXM6sN5vLwAKvaJS1pQVu8mOFFUa_ET4JuHNTFAxKURFerJYHDUWXLXl1vDofYXuij45JZelYOjEFoCOn7E6Vxu0fwV7ACPzArcno1rYuVxGB7JY6G7__e4_KZW4lTYIaHSLVaVLzklZBLZnQw047oq5-Q/s16000/volks.gif") no-repeat center;
+    width: 330px;
+    height: 105px;
+    background-size: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 30%;
+    animation: myfirst 22s linear infinite;
+}
+
+.new_footer_top .footer_bg .footer_bg_two {
+    background: url("https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyLGwEUVwPK6Vi8xXMymsc-ZXVwLWyXhogZxbcXQYSY55REw_0D4VTQnsVzCrL7nsyjd0P7RVOI5NKJbQ75koZIalD8mqbMquP20fL3DxsWngKkOLOzoOf9sMuxlbyfkIBTsDw5WFUj-YJiI50yzgVjF8cZPHhEjkOP_PRTQXDHEq8AyWpBiJdN9SfQA/s16000/cyclist.gif") no-repeat center;
+    width: 88px;
+    height: 100px;
+    background-size: 100%;
+    position: absolute;
+    bottom: 0;
+    left: 38%;
+    animation: myfirst 30s linear infinite;
+}
+.mb-0{
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    padding-bottom:40px;
+}
+
+/* Animations */
+@keyframes myfirst {
+    0% {
+        left: -25%;
+    }
+    100% {
+        left: 100%;
+    }
+}
+@media (max-width: 600pxpx) {
+    .container{
+        position: relative;
+    }
+}

@@ -1,0 +1,56 @@
+.main{
+    display: flex;
+}
+.mainimg img{
+    height: 500px;
+    width: 100%;
+}
+.first{
+    height: auto;
+    width: 50%;
+}
+.first{
+height: auto;
+width: 50%;
+overflow: hidden;
+}
+.second{
+    /* padding-left: 20px; */
+    text-align: left;
+    padding-top: 50px;
+}
+.sakshi{
+padding-top: 50px;
+height: auto;
+width: 50%;
+overflow: hidden;
+}
+.table{
+    padding-top:50px;
+    height:auto;
+    width:50%;
+    overflow:hidden;
+}
+.table2{
+    padding-left: 20px;
+    text-align: left;
+    padding-top: 50px;
+}
+.keshri{
+    display: flex;
+}
+.row1{
+    padding-top:50px;
+    height:auto;
+    width:50%;
+    overflow:hidden;
+}
+.row2
+{
+        padding-left: 20px;
+        text-align: left;
+        padding-top: 50px;
+
+}
+
+

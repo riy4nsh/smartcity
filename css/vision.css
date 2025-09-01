@@ -1,0 +1,203 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family:Poppins;
+}
+body{
+  background-color: white;
+}
+/* navbar start */
+
+/* Assuming you're trying to target a specific class, such as `.navbar` */
+.navbar {
+  max-width: 100%;
+  height: 50px;
+  background-color: #f2f2f2;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 20px;
+  align-items: center;
+  position: sticky; /* Make the navbar sticky */
+  top: 0; /* Stick to the top of the page */
+  z-index: 1000; /* Ensure it's above other content */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1); /* Optional: Add a shadow for visual effect */
+  /* filter: opacity(0.8);  */
+}
+.logo img{
+  height: 70px;
+  width: 100%;
+  object-fit: cover;
+  overflow: hidden;
+
+  
+}
+
+a {
+color: black;
+font-size: 18px;
+text-decoration: none;
+}
+
+
+
+/* Navbar General Styling */
+.navbar {
+  text-decoration: none;
+  color: black;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Logo Styling */
+.logo {
+  font-family: cursive;
+  font-size: 30px;
+  font-weight: bolder;
+  padding-left: 20px;
+  padding-top: 10px;
+}
+
+/* Navigation Links */
+.nav-links {
+  display: flex;
+  gap: 60px;
+  font-size: 20px;
+  padding-bottom: 40px;
+}
+
+/* Icons Styling */
+.nav-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 25px;
+  padding-bottom: 40px;
+}
+
+/* Icons Flexbox Child */
+.nav-icons a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .navbar {
+      flex-direction: column;
+      height: auto;
+      padding: 10px;
+      text-align: center;
+  }
+  
+  .nav-links {
+      gap: 50px;
+      font-size: 18px;
+      margin-top: 10px;
+  }
+  
+  .nav-icons {
+      gap: 10px;
+      margin-top: 10px;
+  }
+  
+  .logo {
+      font-size: 26px;
+  }
+}
+
+
+
+/* navbar end */
+
+/* login bottom */
+
+
+
+/* CSS */
+.button-85 {
+    padding: 0.3em 1.2em;
+    border: none;
+    outline: none;
+    color: rgb(255, 255, 255);
+    background: #111;
+    cursor: pointer;
+    position: relative;
+    z-index: 0;
+    border-radius: 5px;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: manipulation;
+    font-size: 16px;
+    color: black;
+    font-weight: bolder;
+  }
+  
+  .button-85:before {
+    content: "";
+    background: linear-gradient(
+      45deg,
+      #ff0000,
+      #ff7300,
+      #fffb00,
+      #48ff00,
+      #00ffd5,
+      #002bff,
+      #7a00ff,
+      #ff00c8,
+      #ff0000
+    );
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    background-size: 400%;
+    z-index: -1;
+    filter: blur(5px);
+    -webkit-filter: blur(5px);
+    width: calc(100% + 4px);
+    height: calc(100% + 4px);
+    animation: glowing-button-85 20s linear infinite;
+    transition: opacity 0.3s ease-in-out;
+    border-radius: 10px;
+  }
+  
+  @keyframes glowing-button-85 {
+    0% {
+      background-position: 0 0;
+    }
+    50% {
+      background-position: 400% 0;
+    }
+    100% {
+      background-position: 0 0;
+    }
+  }
+  
+  .button-85:after {
+    z-index: -1;
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    background: #ffffff;
+    left: 0;
+    top: 0;
+    border-radius: 5px;
+  }
+  
+
+  .home{
+    height: 60px;
+    width: 100%;
+    background-color: #f2f2f2;
+}
+.home h3{
+padding-left: 13%;
+padding-top: 20px;
+color: red;
+}
+.home a{
+    text-decoration: none;
+    color: black;
+}
+.home a:hover{
+    color: red;
+}
